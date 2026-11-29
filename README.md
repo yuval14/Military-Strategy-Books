@@ -1,5 +1,29 @@
 # Military Strategy Books
 
+![Military Strategy Books research portal](Images/research-portal.svg)
+
+[Launch interactive explorer](https://yuval14.github.io/Military-Strategy-Books/) · [Full catalog](CATALOG.md) · [Sources and method](SOURCES_AND_METHOD.md)
+
+## Research at a glance
+
+| Books | Country or tradition labels | Research families |
+| ---: | ---: | ---: |
+| 61 | 38 | 7 |
+
+## Explore by research family
+
+| Family | Books |
+| --- | ---: |
+| Strategic theory & classics | 15 |
+| National & grand strategy | 21 |
+| Military education & doctrine | 6 |
+| Irregular & hybrid warfare | 6 |
+| Maritime & air power | 6 |
+| Modern warfare & innovation | 4 |
+| Cyber & military AI | 3 |
+
+The explorer provides card and table views, search, country and family filters, edition-year and access filters, distribution charts, and CSV/JSON export. Editorial families classify each book by its primary subject. The canonical Markdown catalog remains authoritative.
+
 A curated, international catalog of books on military strategy, strategic thought, and the relationship between force and policy.
 
 The catalog records each book's **country or tradition of origin** separately from its publisher and from the country it studies. Its growing entries span ancient and modern works associated with Australia, Brazil, Canada, China, Egypt, Finland, France, Greece, India, Iran-focused scholarship, Israel, Japan, Norway, Pakistan, Poland, Prussia/Germany, South Africa, Sweden, Taiwan, Turkey, Vietnam, the Soviet Union, the United Kingdom, and the United States. This is a growing reference project, not an exhaustive survey of every country's literature.
