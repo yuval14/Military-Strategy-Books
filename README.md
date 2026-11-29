@@ -6,7 +6,7 @@ The catalog records each book's **country or tradition of origin** separately fr
 
 ## Browse
 
-- [Browse the catalog](https://yuval14.github.io/Military-Strategy-Books/) — filter by country and book type, search, and sort all 51 titles. The catalog source is `CATALOG.md`.
+- [Browse the catalog](https://yuval14.github.io/Military-Strategy-Books/) — filter by country and book type, search, and sort all 61 titles. The catalog source is `CATALOG.md`.
 - [Sources and method](SOURCES_AND_METHOD.md) — selection rules and how country of origin is assigned
 - [Terms of use](TERMS_OF_USE.md)
 - [License](LICENSE.md)
