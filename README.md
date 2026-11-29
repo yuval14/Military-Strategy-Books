@@ -50,3 +50,13 @@ Suggestions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 Original catalog descriptions, selection, and project documentation are made available under [CC BY 4.0](LICENSE.md), except where a file or item says otherwise. Book text, translations, publisher descriptions, covers, and other third-party material remain subject to their own rights and terms.
+
+## Related research repositories
+
+- [Artificial Intelligence Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield)
+- [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution)
+- [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering)
+- [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling)
+- [Managing the Cyber Frontline](https://github.com/yuval14/Managing-the-Cyber-Frontline)
+
+[Research portfolio - Yuval Sinay](https://github.com/yuval14)
